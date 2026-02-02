@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Ecommerce" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- For API 24–30 -->
+        <item name="android:windowBackground">@drawable/splash_background</item>
+
+        <!-- For API 31+ -->
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">@color/background</item>
+        <item name="android:windowSplashScreenAnimatedIcon" tools:targetApi="31">@drawable/logo</item>
+
+    </style>
+
+    <style name="Theme.Ecommerce" parent="Base.Theme.Ecommerce" />
+
+
+</resources>
