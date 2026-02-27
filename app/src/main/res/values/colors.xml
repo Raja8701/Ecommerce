@@ -5,7 +5,8 @@
 
     <color name="themeColor1">#3E9252</color>
     <color name="themeColor2">#346F6F</color>
-    <color name="background">#e8f3ef</color>
+    <color name="background">#FFe8f3ef</color>
+    <color name="themeColor">#1F4D4F</color>
 
     <!--<color name="themeColor1">#33B154</color>
     <color name="themeColor2">#3A9292</color>-->

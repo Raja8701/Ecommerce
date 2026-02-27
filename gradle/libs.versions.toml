@@ -14,8 +14,17 @@ retrofit = "2.9.0"
 okhttp = "4.11.0"
 coroutines = "1.7.3"
 room = "2.6.1"
-firebase = "32.7.0"
+firebase = "33.7.0"
 lifecycle = "2.8.0"
+splashscreen  = "1.0.1"
+googleServices = "4.4.2"
+crashlyticsPlugin = "3.0.2"
+mockito = "5.7.0"
+mockitoKotlin = "5.1.0"
+archCoreTesting = "2.2.0"
+espresso  = "3.5.1"
+
+
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -29,7 +38,8 @@ androidx-constraintlayout = { group = "androidx.constraintlayout", name = "const
 
 # hilt
 hilt-android = {group = "com.google.dagger", name = "hilt-android", version.ref = "hilt"}
-hilt-compiler = {group = "com.google.dagger", name = "hilt-compiler", version.ref = "hilt"}
+hilt-compiler = {group = "com.google.dagger", name = "hilt-android-compiler", version.ref = "hilt"}
+hilt-android-testing = {group = "com.google.dagger", name = "hilt-android-testing", version.ref = "hilt"}
 
 # Retrofit + Okhttp
 retrofit = {group = "com.squareup.retrofit2", name = "retrofit", version.ref = "retrofit"}
@@ -50,9 +60,22 @@ firebase-bom = {group = "com.google.firebase", name = "firebase-bom", version.re
 firebase-auth = {group = "com.google.firebase", name = "firebase-auth-ktx"}
 firebase-crashlytics = {group = "com.google.firebase", name = "firebase-crashlytics-ktx"}
 
+
+
 # Lifecycle
 lifecycle-viewmodel = {group = "androidx.lifecycle", name = "lifecycle-viewmodel-ktx", version.ref = "lifecycle"}
 lifecycle-livedata = {group = "androidx.lifecycle", name = "lifecycle-livedata-ktx", version.ref = "lifecycle"}
+
+# Splash Screen
+androidx-core-splashscreen  = { module = "androidx.core:core-splashscreen", version.ref = "splashscreen" }
+
+# Testing
+mockito-core = { group = "org.mockito", name = "mockito-core", version.ref = "mockito" }
+mockito-kotlin = { group = "org.mockito.kotlin", name = "mockito-kotlin", version.ref = "mockitoKotlin" }
+arch-core-testing = { group = "androidx.arch.core", name = "core-testing", version.ref = "archCoreTesting" }
+espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espresso" }
+espresso-intents = { group = "androidx.test.espresso", name = "espresso-intents", version.ref = "espresso" }
+
 
 
 [plugins]
@@ -60,4 +83,6 @@ android-application = { id = "com.android.application", version.ref = "agp" }
 kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
 kotlin-kapt = { id = "org.jetbrains.kotlin.kapt" }
 hilt = {id = "com.google.dagger.hilt.android", version.ref = "hilt"}
+google-services = { id = "com.google.gms.google-services", version.ref = "googleServices" }
+firebase-crashlytics = { id = "com.google.firebase.crashlytics", version.ref = "crashlyticsPlugin" }
 
