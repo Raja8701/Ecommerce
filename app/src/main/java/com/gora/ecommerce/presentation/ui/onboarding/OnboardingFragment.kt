@@ -36,7 +36,7 @@ class OnboardingFragment : Fragment(R.layout.fragment_onboading) {
 
         binding.onboardingTitle.text = param1
         binding.onboardingDesc.text = param2
-        param3?.let { binding.onboardingImage.setImageResource(it) }
+        binding.onboardingImage.setImageResource(param3)
     }
 
     override fun onDestroyView() {
