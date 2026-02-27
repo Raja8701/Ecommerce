@@ -7,14 +7,8 @@ import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import com.gora.ecommerce.MainActivity
-import com.gora.ecommerce.data.auth.AuthRepository
-import com.gora.ecommerce.data.prefs.PreferencesRepository
 import com.gora.ecommerce.presentation.ui.onboarding.OnboardingActivity
-import dagger.Module
-import dagger.Provides
-import dagger.hilt.InstallIn
 import dagger.hilt.android.AndroidEntryPoint
-import dagger.hilt.components.SingletonComponent
 
 @SuppressLint("CustomSplashScreen")
 @AndroidEntryPoint

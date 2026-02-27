@@ -45,7 +45,7 @@ class SplashActivityTest {
     fun when_navigation_is_main_activity_then_MainActivity_started(){
         TestModule.firstLaunch = false
         TestModule.loggedIn = true
-        val scenario = ActivityScenario.launch(SplashActivity::class.java)
+        ActivityScenario.launch(SplashActivity::class.java)
         Intents.intended(hasComponent(MainActivity::class.java.name))
     }
 
@@ -53,7 +53,7 @@ class SplashActivityTest {
     fun when_navigation_is_auth_activity_then_AuthActivity_started(){
         TestModule.firstLaunch = false
         TestModule.loggedIn = false
-        val scenario = ActivityScenario.launch(SplashActivity::class.java)
+         ActivityScenario.launch(SplashActivity::class.java)
         Intents.intended(hasComponent(MainActivity::class.java.name))
     }
 
@@ -61,7 +61,7 @@ class SplashActivityTest {
     fun when_navigation_is_onBoard_activity_then_OnboardingActivity_started(){
         TestModule.firstLaunch = true
         TestModule.loggedIn = false
-        val scenario = ActivityScenario.launch(SplashActivity::class.java)
+        ActivityScenario.launch(SplashActivity::class.java)
         Intents.intended(hasComponent(OnboardingActivity::class.java.name))
     }
 }

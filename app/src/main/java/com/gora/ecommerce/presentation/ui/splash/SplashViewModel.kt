@@ -1,13 +1,8 @@
 package com.gora.ecommerce.presentation.ui.splash
 
-import android.app.Application
-import androidx.appcompat.app.AppCompatActivity.MODE_PRIVATE
-import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.ViewModel
-import com.google.firebase.Firebase
-import com.google.firebase.auth.FirebaseAuth
 import com.gora.ecommerce.data.auth.AuthRepository
 import com.gora.ecommerce.data.prefs.PreferencesRepository
 import dagger.hilt.android.lifecycle.HiltViewModel
