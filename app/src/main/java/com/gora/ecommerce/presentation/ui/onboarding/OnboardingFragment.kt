@@ -14,26 +14,18 @@ import com.gora.ecommerce.databinding.FragmentOnboadingBinding
  */
 class OnboardingFragment : Fragment(R.layout.fragment_onboading) {
 
-    private var param1: String? = null
-    private var param2: String? = null
-    private var param3: Int? = null
-
     private var _binding: FragmentOnboadingBinding? = null
     private val binding get() = _binding!!
 
-    override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
-        arguments?.let {
-            param1 = it.getString(TITLE)
-            param2 = it.getString(DESC)
-            param3 = it.getInt(IMAGE)
-        }
-    }
+    private val param1: String by lazy { arguments?.getString(TITLE) ?: "" }
+    private val param2: String by lazy { arguments?.getString(DESC) ?: ""}
+    private val param3: Int by lazy { arguments?.getInt(IMAGE) ?: 0 }
+
 
     override fun onCreateView(
         inflater: LayoutInflater, container: ViewGroup?,
         savedInstanceState: Bundle?
-    ): View? {
+    ): View {
         // Inflate the layout for this fragment
         _binding = FragmentOnboadingBinding.inflate(inflater, container,false)
         return binding.root
